@@ -306,15 +306,21 @@ export function HeroSection() {
               background: 'radial-gradient(ellipse 70% 50% at 50% 60%, rgba(37,99,235,0.18), transparent 70%)',
             }}
           />
-          {/* Student illustration — drop your asset into /public/student.png and uncomment:
+          {/* Student illustration */}
           <motion.div
-            className="absolute -left-[140px] bottom-0 w-[180px] hidden xl:block z-20 pointer-events-none"
+            className="absolute -left-[150px] bottom-0 w-[200px] hidden xl:block z-20 pointer-events-none"
             animate={{ y: [0, -9, 0] }}
             transition={{ duration: 3.8, repeat: Infinity, ease: 'easeInOut' }}
           >
-            <img src="/student.png" alt="" className="w-full h-auto" />
+            {/* Lime glow behind figure */}
+            <div
+              className="absolute inset-0 -z-10"
+              style={{
+                background: 'radial-gradient(ellipse 60% 50% at 50% 70%, rgba(224,255,130,0.08) 0%, transparent 70%)',
+              }}
+            />
+            <img src="/student.svg" alt="" className="w-full h-auto" />
           </motion.div>
-          */}
           <LaptopFrame>
             <ExamPreview />
           </LaptopFrame>
