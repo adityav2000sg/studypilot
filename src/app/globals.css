@@ -9,6 +9,14 @@
 }
 
 :root {
+  /* ── Marketing site palette — always dark regardless of theme ── */
+  --mkt-bg: #050505;
+  --mkt-section: #080808;
+  --mkt-text: #ffffff;
+  --mkt-text-muted: rgba(255,255,255,0.5);
+  --mkt-border: rgba(255,255,255,0.07);
+  --mkt-glass: rgba(0,0,0,0.65);
+
   /* ── Surfaces ── */
   --bg: #F8F8F7;
   --bg-card: #FFFFFF;
@@ -43,6 +51,14 @@
 }
 
 html.dark {
+  /* ── Marketing site palette (dark mode) ── */
+  --mkt-bg: #050505;
+  --mkt-section: #080808;
+  --mkt-text: #ffffff;
+  --mkt-text-muted: rgba(255,255,255,0.5);
+  --mkt-border: rgba(255,255,255,0.07);
+  --mkt-glass: rgba(0,0,0,0.65);
+
   /* ── Surfaces ── */
   --bg: #020617;
   --bg-card: rgba(15, 23, 42, 0.70);

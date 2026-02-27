@@ -570,7 +570,7 @@ function TestimonialsSection() {
 
 function FinalCTA() {
   return (
-    <section className="py-24 px-4 sm:px-6 bg-[#050505]" id="get-started">
+    <section className="py-24 px-4 sm:px-6 bg-[#050505]">
       <div className="max-w-6xl mx-auto">
         <Reveal>
           <div className="relative rounded-[32px] border border-white/[0.08] bg-white/[0.025] p-12 sm:p-16 text-center overflow-hidden">
@@ -586,7 +586,7 @@ function FinalCTA() {
                 faster, and perform better when it counts.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
-                <PillButton href="#">Get started — it&apos;s free</PillButton>
+                <PillButton href="/#get-started">Get started — it&apos;s free</PillButton>
                 <SecondaryButton href="/how-it-works">
                   Learn more <ArrowRight size={13} />
                 </SecondaryButton>

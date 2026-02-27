@@ -21,7 +21,7 @@ export default function RootLayout({
               (function() {
                 try {
                   var stored = localStorage.getItem('sp-theme');
-                  if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                  if (stored !== 'light') {
                     document.documentElement.classList.add('dark');
                   }
                 } catch(e) {}

@@ -181,7 +181,7 @@ export default function HowItWorksPage() {
                   Upload your materials and generate a practice exam in under two minutes.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
-                  <PillButton href="#">Get started free</PillButton>
+                  <PillButton href="/#get-started">Get started free</PillButton>
                   <SecondaryButton href="/product">
                     Explore the product <ArrowRight size={13} />
                   </SecondaryButton>

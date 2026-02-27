@@ -15,7 +15,7 @@ export function WaitlistSection() {
   }
 
   return (
-    <section className="relative py-24 px-4 sm:px-6 overflow-hidden bg-[#050505]">
+    <section id="get-started" className="relative py-24 px-4 sm:px-6 overflow-hidden" style={{ background: 'var(--mkt-bg)' }}>
       {/* Top separator line */}
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/[0.1] to-transparent" />
 

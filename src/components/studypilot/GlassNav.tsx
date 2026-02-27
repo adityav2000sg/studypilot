@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Menu, X, Sun, Moon } from 'lucide-react'
 
 const NAV_LINKS = [
   { label: 'Product', href: '/product' },
@@ -10,6 +10,34 @@ const NAV_LINKS = [
   { label: 'Pricing', href: '/pricing' },
   { label: 'Blog', href: '/blog' },
 ]
+
+function ThemeToggle() {
+  const [dark, setDark] = useState(true)
+
+  useEffect(() => {
+    setDark(document.documentElement.classList.contains('dark'))
+  }, [])
+
+  function toggle() {
+    const next = !dark
+    setDark(next)
+    document.documentElement.classList.toggle('dark', next)
+    localStorage.setItem('sp-theme', next ? 'dark' : 'light')
+  }
+
+  return (
+    <button
+      onClick={toggle}
+      className="p-1.5 rounded-lg text-white/40 hover:text-white/75 hover:bg-white/[0.06] transition-all"
+      aria-label="Toggle theme"
+    >
+      {dark
+        ? <Sun size={14} strokeWidth={1.8} />
+        : <Moon size={14} strokeWidth={1.8} />
+      }
+    </button>
+  )
+}
 
 export function GlassNav() {
   const [scrolled, setScrolled] = useState(false)
@@ -57,15 +85,16 @@ export function GlassNav() {
           </nav>
 
           {/* Desktop CTAs — right */}
-          <div className="hidden md:flex items-center justify-end gap-3">
+          <div className="hidden md:flex items-center justify-end gap-2">
+            <ThemeToggle />
             <a
               href="/about"
-              className="text-[13px] text-white/45 hover:text-white/75 transition-colors"
+              className="text-[13px] text-white/45 hover:text-white/75 transition-colors px-2"
             >
               About
             </a>
             <a
-              href="#get-started"
+              href="/#get-started"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white text-black text-[13px] font-semibold hover:bg-white/90 transition-colors"
             >
               Get started
@@ -73,7 +102,8 @@ export function GlassNav() {
           </div>
 
           {/* Mobile toggle — right */}
-          <div className="md:hidden flex justify-end">
+          <div className="md:hidden flex justify-end items-center gap-2">
+            <ThemeToggle />
             <button
               className="p-2 rounded-lg text-white/50 hover:text-white hover:bg-white/[0.05] transition-colors"
               onClick={() => setMobileOpen(!mobileOpen)}
@@ -106,13 +136,13 @@ export function GlassNav() {
               ))}
               <div className="mt-2 pt-2 border-t border-white/[0.06] flex flex-col gap-2">
                 <a
-                  href="#"
+                  href="/about"
                   className="block px-4 py-3 text-[14px] text-white/50 hover:text-white rounded-xl transition-colors"
                 >
-                  Sign in
+                  About
                 </a>
                 <a
-                  href="#get-started"
+                  href="/#get-started"
                   className="block px-4 py-3 text-[14px] font-semibold bg-white text-black rounded-xl text-center hover:bg-white/90 transition-colors"
                 >
                   Get started

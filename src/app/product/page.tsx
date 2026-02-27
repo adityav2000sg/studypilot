@@ -283,7 +283,7 @@ export default function ProductPage() {
                   Get access to the full StudyPilot exam engine. Free to start.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3 mt-2">
-                  <PillButton href="#">Get started free</PillButton>
+                  <PillButton href="/#get-started">Get started free</PillButton>
                   <SecondaryButton href="/pricing">
                     View pricing <ArrowRight size={13} />
                   </SecondaryButton>

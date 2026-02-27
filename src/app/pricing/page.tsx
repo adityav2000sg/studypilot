@@ -223,7 +223,7 @@ export default function PricingPage() {
             you figure it out.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
-            <PillButton href="#">Start for free</PillButton>
+            <PillButton href="/#get-started">Start for free</PillButton>
             <SecondaryButton href="/about">
               Contact us <ArrowRight size={13} />
             </SecondaryButton>
