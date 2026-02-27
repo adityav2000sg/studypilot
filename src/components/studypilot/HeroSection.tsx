@@ -409,7 +409,7 @@ export function HeroSection() {
 
           {/* Line 2: "to [Rocket] study." with wavy underline */}
           <motion.span
-            className="block"
+            className="block text-white/90"
             initial={{ opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.78, delay: 0.26, ease: EASE_OUT_EXPO }}
